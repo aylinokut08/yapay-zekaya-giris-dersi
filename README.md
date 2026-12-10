@@ -1,1 +1,1 @@
-# yapay-zekaya-giri-
+# yapay-zekaya-giriş-dersi
